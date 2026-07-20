@@ -1,0 +1,47 @@
+{
+  "app": {
+    "title": "LinguaShield",
+    "subtitle": "Legal audit with 100% private AI"
+  },
+  "upload": {
+    "title": "Upload document",
+    "drag": "Drag a PDF here or click to select",
+    "formats": "PDF, PNG, JPEG or TIFF. Max. 50 MB.",
+    "success": "Document uploaded successfully",
+    "error": "Error uploading document"
+  },
+  "analyze": {
+    "title": "Analyze document",
+    "button": "Analyze",
+    "analyzing": "Analyzing...",
+    "results": "Analysis results",
+    "risks": "Detected risks",
+    "abusive": "Abusive clauses",
+    "gdpr": "GDPR compliance",
+    "summary": "Executive summary"
+  },
+  "script": {
+    "title": "Generate script",
+    "placeholder": "Describe in natural language what you need...",
+    "button": "Generate script",
+    "generating": "Generating...",
+    "result": "Generated script",
+    "execute": "Ejecutar script",
+    "executing": "Ejecutando...",
+    "output": "Salida del script"
+  },
+  "language": {
+    "es": "Español",
+    "en": "English",
+    "de": "Deutsch"
+  },
+"profile": {
+  "title": "Perfil",
+  "changePassword": "Cambiar contraseña",
+  "currentPassword": "Contraseña actual",
+  "newPassword": "Nueva contraseña",
+  "update": "Actualizar contraseña",
+  "updating": "Actualizando...",
+  "success": "Contraseña actualizada"
+}
+}

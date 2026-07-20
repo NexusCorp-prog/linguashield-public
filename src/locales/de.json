@@ -1,0 +1,47 @@
+{
+  "app": {
+    "title": "LinguaShield",
+    "subtitle": "Rechtsprüfung mit 100% privater KI"
+  },
+  "upload": {
+    "title": "Dokument hochladen",
+    "drag": "Ziehen Sie eine PDF hierher oder klicken Sie zum Auswählen",
+    "formats": "PDF, PNG, JPEG oder TIFF. Max. 50 MB.",
+    "success": "Dokument erfolgreich hochgeladen",
+    "error": "Fehler beim Hochladen des Dokuments"
+  },
+  "analyze": {
+    "title": "Dokument analysieren",
+    "button": "Analysieren",
+    "analyzing": "Analysiere...",
+    "results": "Analyseergebnisse",
+    "risks": "Erkannte Risiken",
+    "abusive": "Missbräuchliche Klauseln",
+    "gdpr": "DSGVO-Konformität",
+    "summary": "Zusammenfassung"
+  },
+  "script": {
+    "title": "Skript generieren",
+    "placeholder": "Beschreiben Sie in natürlicher Sprache, was Sie benötigen...",
+    "button": "Skript generieren",
+    "generating": "Generiere...",
+    "result": "Generiertes Skript",
+    "execute": "Skript ausführen",
+    "executing": "Führe aus...",
+    "output": "Skript-Ausgabe"
+  },
+  "language": {
+    "es": "Español",
+    "en": "English",
+    "de": "Deutsch"
+  },
+  "profile": {
+    "title": "Perfil",
+    "changePassword": "Cambiar contraseña",
+    "currentPassword": "Contraseña actual",
+    "newPassword": "Nueva contraseña",
+    "update": "Actualizar contraseña",
+    "updating": "Actualizando...",
+    "success": "Contraseña actualizada"
+  }
+}

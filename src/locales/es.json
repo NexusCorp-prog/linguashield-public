@@ -1,0 +1,82 @@
+{
+  
+  "app": {
+    "title": "LinguaShield",
+    "subtitle": "Auditoría legal con IA 100% privada"
+  },
+  "upload": {
+    "title": "Subir documento",
+    "drag": "Arrastra un PDF aquí o haz clic para seleccionarlo",
+    "formats": "PDF, PNG, JPEG o TIFF. Máx. 50 MB.",
+    "success": "Documento subido correctamente",
+    "error": "Error al subir el documento"
+  },
+  "analyze": {
+    "title": "Analizar documento",
+    "button": "Analizar",
+    "analyzing": "Analizando...",
+    "results": "Resultados del análisis",
+    "risks": "Riesgos detectados",
+    "abusive": "Cláusulas abusivas",
+    "gdpr": "Cumplimiento GDPR",
+    "summary": "Resumen ejecutivo"
+  },
+  
+  "language": {
+    "es": "Español",
+    "en": "English",
+    "de": "Deutsch"
+  },
+  "hero": {
+    "cta_demo": "Probar demo gratuita",
+    "cta_pricing": "Ver planes"
+  },
+  "features": {
+    "title": "¿Por qué LinguaShield?",
+    "privacy": { "name": "Privacidad Total", "desc": "IA 100% local. Tus documentos nunca salen de tu servidor." },
+    "multi": { "name": "30+ Idiomas", "desc": "Analiza contratos en cualquier idioma, interfaz multiidioma." },
+    "speed": { "name": "Resultados en segundos", "desc": "Informes detallados en menos de 60 segundos." },
+    "price": { "name": "10x más barato", "desc": "Precios desde $29/mes frente a competidores de $500+." }
+  },
+  "pricing": {
+    "title": "Planes",
+    "cta": "Empezar ahora",
+    "legal": {
+      "name": "Legal",
+      "features": ["30 idiomas", "Detección GDPR", "Informes básicos"]
+    },
+    "devsec": {
+      "name": "DevSec Pro",
+      "features": ["Todo lo de Legal", "Escaneo de repositorios Git", "Detección de secretos"]
+    },
+    "legalpro": {
+      "name": "Legal Pro",
+      "features": ["Todo lo de DevSec Pro", "500+ plantillas", "Alertas regulatorias"]
+    }
+  },
+  "script": {
+    "title": "Generar script",
+    "placeholder": "Describe en lenguaje natural lo que necesitas...",
+    "button": "Generar script",
+    "generating": "Generando...",
+    "result": "Script generado",
+    "execute": "Ejecutar script",
+    "executing": "Ejecutando...",
+    "output": "Salida del script"
+  },
+  "profile": {
+  "title": "Perfil",
+  "changePassword": "Cambiar contraseña",
+  "currentPassword": "Contraseña actual",
+  "newPassword": "Nueva contraseña",
+  "update": "Actualizar contraseña",
+  "updating": "Actualizando...",
+  "success": "Contraseña actualizada"
+},
+  "dashboard": {
+    "welcome": "Bienvenido al panel de control",
+    "documents": "Tus documentos",
+    "noDocuments": "No has subido ningún documento aún.",
+    "uploadNew": "Subir nuevo documento"
+  }
+}

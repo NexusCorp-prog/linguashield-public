@@ -1,0 +1,99 @@
+{
+  "app": {
+    "title": "LinguaShield",
+    "subtitle": "Legal audit with 100% private AI"
+  },
+  "hero": {
+    "cta_demo": "Try free demo",
+    "cta_pricing": "View plans"
+  },
+  "upload": {
+    "title": "Upload document",
+    "drag": "Drag a PDF here or click to select",
+    "formats": "PDF, PNG, JPEG or TIFF. Max. 50 MB.",
+    "success": "Document uploaded successfully",
+    "error": "Error uploading document"
+  },
+  "analyze": {
+    "title": "Analyze document",
+    "button": "Analyze",
+    "analyzing": "Analyzing...",
+    "results": "Analysis results",
+    "risks": "Detected risks",
+    "abusive": "Abusive clauses",
+    "gdpr": "GDPR compliance",
+    "summary": "Executive summary"
+  },
+  "script": {
+    "title": "Generate script",
+    "placeholder": "Describe in natural language what you need...",
+    "button": "Generate script",
+    "generating": "Generating...",
+    "result": "Generated script",
+    "execute": "Execute script",
+    "executing": "Executing...",
+    "output": "Script output"
+  },
+  "profile": {
+    "title": "Profile",
+    "changePassword": "Change password",
+    "currentPassword": "Current password",
+    "newPassword": "New password",
+    "update": "Update password",
+    "updating": "Updating...",
+    "success": "Password updated"
+  },
+  "features": {
+    "title": "Why LinguaShield?",
+    "privacy": {
+      "name": "Total Privacy",
+      "desc": "100% local AI. Your documents never leave your server."
+    },
+    "multi": {
+      "name": "30+ Languages",
+      "desc": "Analyze contracts in any language, multilingual interface."
+    },
+    "speed": {
+      "name": "Results in seconds",
+      "desc": "Detailed reports in less than 60 seconds."
+    },
+    "price": {
+      "name": "10x cheaper",
+      "desc": "Starting at $29/mo vs. competitors at $500+."
+    }
+  },
+  "pricing": {
+    "title": "Plans",
+    "cta": "Start now",
+    "legal": {
+      "name": "Legal",
+      "features": [
+        "30 languages",
+        "GDPR detection",
+        "Basic reports"
+      ]
+    },
+    "devsec": {
+      "name": "DevSec Pro",
+      "features": [
+        "All Legal features",
+        "Git repository scanning",
+        "Secret detection"
+      ]
+    },
+    "legalpro": {
+      "name": "Legal Pro",
+      "features": [
+        "All DevSec features",
+        "500+ templates",
+        "Regulatory alerts"
+      ]
+    }
+  },
+  "language": {
+    "es": "Español",
+    "en": "English",
+    "de": "Deutsch",
+    "it": "Italiano"
+  }
+}
